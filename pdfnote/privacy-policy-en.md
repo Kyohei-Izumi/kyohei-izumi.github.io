@@ -1,6 +1,6 @@
 # pdfNote Privacy Policy
 
-Last updated: October 4, 2026
+Last updated: October 31, 2026
 
 This Privacy Policy explains how personal information is handled in connection with pdfNote as published by Kyohei Izumi in the Microsoft Store (the "Store Edition") and in connection with communications that you send to us. Terms defined in the pdfNote Terms of Use have the same meanings in this Policy.
 
@@ -9,7 +9,7 @@ This Privacy Policy explains how personal information is handled in connection w
 This summary is provided for convenience. The full text of this Policy governs.
 
 - The Store Edition does not send your documents, their contents, their file names or information about how you use it to us or to any third party. Information leaves the Store Edition only in the cases described in Section 6, such as when you print or open a link.
-- The only connection the Store Edition makes to the internet itself is to download OCR language data that you agree to download (Section 6(g)). If it stops because of an unexpected error, Windows may send an error report to Microsoft, as your Windows settings allow (Section 6(h)).
+- The only connection the Store Edition makes to the internet itself is to download OCR language data that you agree to download (Section 6(g)). To check for a newer version, it asks you each time and then asks the Microsoft Store component of Windows (Section 6(i)). If it stops because of an unexpected error, Windows may send an error report to Microsoft, as your Windows settings allow (Section 6(h)).
 - The Store Edition contains no advertising, analytics or telemetry, and it does not use an advertising identifier or location information.
 - Your settings and the working files described in Section 4 are stored on your device, where we have no access to them.
 - We receive personal information only when you contact us (Section 8), and we see only aggregated or de-identified reports that Microsoft makes available to publishers (Section 7).
@@ -85,6 +85,8 @@ Information leaves the Store Edition only in the following cases. Apart from the
 (g) **Downloading OCR language data.** If the language data that OCR needs is not on your device, the Store Edition asks you whether to download it. Only if you agree does it connect to GitHub (raw.githubusercontent.com), operated by GitHub, Inc., and download language data files published by the Tesseract OCR project. GitHub receives the information that any internet request carries, such as your IP address, together with the names of the files requested and the name and version of the Store Edition. Your documents, their contents, their file names and information about how you use the Store Edition are not sent. GitHub handles this information under its privacy statement. The downloaded files are stored as the OCR language data described in Section 4.
 
 (h) **Reports of unexpected errors.** If the Store Edition stops because of an unexpected error, Windows Error Reporting may send an error report to Microsoft, as your Windows diagnostic data settings allow. The report contains technical information such as the name and version of the Store Edition, the type of error and where in the program it occurred, and, depending on your Windows settings, may include part of the memory contents at that moment, which can include parts of open documents. The report is sent by Windows, not by the Store Edition, and the Microsoft Privacy Statement applies. As described in Section 7.2, we see the information that Microsoft makes available in Partner Center.
+
+(i) **Checking for a newer version.** When you ask, in the version window, to check for a newer version, the Store Edition asks you whether it may connect to the internet. Only if you agree does it ask the Microsoft Store component of Windows whether an update of the Store Edition is available; that component communicates with Microsoft. The Store Edition receives only information about whether an update is available. It sends nothing itself and downloads no update; updates are delivered through the Microsoft Store (Section 6(f)).
 
 The Store Edition does not otherwise connect to the internet. Text recognition (OCR) is performed on your device.
 
